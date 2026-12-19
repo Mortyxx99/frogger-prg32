@@ -1,0 +1,37 @@
+{
+  "schema": "prg32-project",
+  "schema_version": 2,
+  "title": "Frogger",
+  "description": "A PRG32 cartridge written in RISC-V assembly.",
+  "author": "Student",
+  "tags": [
+    "assembly",
+    "classroom"
+  ],
+  "authoring_mode": "assembly",
+  "source": "src/game.S",
+  "entry_points": {
+    "prefix": "frogger",
+    "init": "frogger_init",
+    "update": "frogger_update",
+    "draw": "frogger_draw"
+  },
+  "required_features": [],
+  "sdk": {
+    "name": "prg32-portable-abi",
+    "major": 1,
+    "minor": 8,
+    "hash": "0x71b93e23"
+  },
+  "targets": [
+    "esp32c6",
+    "qemu"
+  ],
+  "build_profiles": {
+    "default": {
+      "source_language": "asm"
+    }
+  },
+  "assets": [],
+  "tests": []
+}
